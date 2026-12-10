@@ -1,7 +1,7 @@
 package cl.duoc.ecolat.dao;
 
 import cl.duoc.ecolat.conexion.ConexionBD;
-import cl.duoc.ecolat.model.EconomistaJefe;
+import cl.duoc.ecolat.modelo.EconomistaJefe;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;

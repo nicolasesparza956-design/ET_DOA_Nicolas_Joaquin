@@ -1,4 +1,4 @@
-package cl.duoc.ecolat.model;
+package cl.duoc.ecolat.modelo;
 
 /**
  * Reporte de corredor bioceánico (apoyo).

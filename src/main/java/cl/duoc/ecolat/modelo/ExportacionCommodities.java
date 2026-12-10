@@ -1,4 +1,4 @@
-package cl.duoc.ecolat.model;
+package cl.duoc.ecolat.modelo;
 
 /**
  * Reporte de exportación de commodities.
@@ -6,7 +6,7 @@ package cl.duoc.ecolat.model;
  * Fondo estimado: US$ 150.000 base; +US$ 65.000 si la volatilidad es crítica
  * o -US$ 25.000 si es estable.
  */
-public class ExportacionMateriasPrimas extends ReporteIndicador implements Transportable {
+public class ExportacionCommodities extends ReporteIndicador implements Transportable {
 
     public static final String TIPO = "Exportación de Commodities";
     public static final double TONELAJE_MAXIMO = 250000;
@@ -18,10 +18,10 @@ public class ExportacionMateriasPrimas extends ReporteIndicador implements Trans
     private double tonelaje;
     private VolatilidadPrecio volatilidad;
 
-    public ExportacionMateriasPrimas(String codigoPais, String sector, int anioFiscal,
-                                     double volumenComercial, String codigoBitacora,
-                                     EstadoReporte estado, double tonelaje,
-                                     VolatilidadPrecio volatilidad) {
+    public ExportacionCommodities(String codigoPais, String sector, int anioFiscal,
+                                  double volumenComercial, String codigoBitacora,
+                                  EstadoReporte estado, double tonelaje,
+                                  VolatilidadPrecio volatilidad) {
         super(codigoPais, sector, anioFiscal, volumenComercial, codigoBitacora, estado);
         setTonelaje(tonelaje);
         setVolatilidad(volatilidad);

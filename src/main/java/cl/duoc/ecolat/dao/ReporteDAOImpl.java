@@ -1,14 +1,14 @@
 package cl.duoc.ecolat.dao;
 
 import cl.duoc.ecolat.conexion.ConexionBD;
-import cl.duoc.ecolat.model.CorredorBioceanico;
-import cl.duoc.ecolat.model.EconomistaJefe;
-import cl.duoc.ecolat.model.EstadoReporte;
-import cl.duoc.ecolat.model.ExportacionCommodities;
-import cl.duoc.ecolat.model.IndicadorInflacionario;
-import cl.duoc.ecolat.model.RegimenCambiario;
-import cl.duoc.ecolat.model.ReporteIndicador;
-import cl.duoc.ecolat.model.VolatilidadPrecio;
+import cl.duoc.ecolat.modelo.CorredorBioceanico;
+import cl.duoc.ecolat.modelo.EconomistaJefe;
+import cl.duoc.ecolat.modelo.EstadoReporte;
+import cl.duoc.ecolat.modelo.ExportacionCommodities;
+import cl.duoc.ecolat.modelo.IndicadorInflacionario;
+import cl.duoc.ecolat.modelo.RegimenCambiario;
+import cl.duoc.ecolat.modelo.ReporteIndicador;
+import cl.duoc.ecolat.modelo.VolatilidadPrecio;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;

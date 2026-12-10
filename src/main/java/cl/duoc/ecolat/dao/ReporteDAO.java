@@ -1,6 +1,6 @@
 package cl.duoc.ecolat.dao;
 
-import cl.duoc.ecolat.model.ReporteIndicador;
+import cl.duoc.ecolat.modelo.ReporteIndicador;
 
 import java.util.List;
 

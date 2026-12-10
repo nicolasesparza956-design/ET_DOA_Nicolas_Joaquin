@@ -1,4 +1,4 @@
-package cl.duoc.ecolat.model;
+package cl.duoc.ecolat.modelo;
 
 /**
   Comportamiento común (C3) de los reportes cuyo volumen físico se mide en toneladas:
